@@ -14,6 +14,7 @@ Artifact: https://claude.ai/artifact/5mSa77SWcB6sGDeV1w1pDi · archivo: made-on-
 
 ## Qué se movió (más reciente primero)
 
+- **2026-12-16** · Cambio oficial: "Posts en la TV" pasa a Disponible (solo posts de imagen) desde el 15 dic. Fuente: post del 15 dic de Kurt Wilms (Senior Director, Product Management, YouTube on TV) y Steve McLendon, "The best of YouTube on TVs in 2026" (https://blog.youtube/news-and-events/best-youtube-on-tv-2026/). Cita: "this week, image posts become viewable on TVs, bringing your favorite channels' photo updates to the big screen." Sin países. El mismo post dice "Rolled out last month, you can now speak into your TV remote's microphone to write and post comments on videos and Shorts right from your couch." La fila tvcomments sigue Disponible desde 23 sep (post del 23 sep: "viewers can now join the conversation straight from the big screen"); ver pendiente sobre la fecha. También: "Late this summer, we expanded Ask YouTube to TVs and gaming consoles" (no es la función de compras de la fila askshop; no se cambia). Las 8 fuentes de siempre sin cambios.
 - **2026-12-15** · Sin cambios oficiales (revisado del 11 al 15 dic). Post nuevo del 10 dic: página de libros en YouTube (youtube.com/books, EE. UU.), lanzamiento fuera del alcance de Made On YouTube; no se añade fila.
 - **2026-12-10** · Sin cambios oficiales. RSS sin posts nuevos desde el 8 dic; las 8 fuentes sin notas de edición ni cambios. Próxima transición por calendario: 31 dic → 1 ene (afiliados 35 países, likeness móvil y voz, Watch With).
 - **2026-12-09** · Cambio por calendario: "Episodios solo para miembros en series de Shorts: nueva experiencia en móvil" pasa a "Disponible por fecha" desde hoy (la ventana de "in the coming weeks" cerró el 8 dic). YouTube no lo ha confirmado; el post de microdramas sigue igual y sin nota de edición. Post nuevo del 8 dic: op-ed de Neal Mohan sobre política de la economía de creadores (publicado antes en Variety), sin lanzamientos. Las 8 fuentes sin cambios.
@@ -39,6 +40,8 @@ Artifact: https://claude.ai/artifact/5mSa77SWcB6sGDeV1w1pDi · archivo: made-on-
 - **2026-09-23** · Made On YouTube 2026 en Nueva York: YouTube publica 8 posts oficiales. Series de Shorts empiezan a desplegarse ese día.
 
 ## Pendientes internos
+
+- Comentarios por voz en TV: el post oficial del 15 dic dice "Rolled out last month" (noviembre), mientras el del 23 sep usaba "can now". Se mantiene since 23 sep porque es la primera fuente oficial que lo da como disponible; si hace falta precisión, citar ambas (detectado 16 dic).
 
 - Miniaturas dinámicas: el post oficial del 7 dic las menciona en presente ("now more plentiful with Dynamic Thumbnails") en contexto del canal de MrBeast, sin decir que estén disponibles para todos. Pasar a Disponible solo si YouTube lo dice explícitamente (detectado 8 dic).
 
